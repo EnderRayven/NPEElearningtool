@@ -1,13 +1,28 @@
 # 考研学习空间 · NPEE Study Space
 
 [![正式版](https://img.shields.io/github/v/release/EnderRayven/NPEElearningtool?display_name=tag&label=正式版&color=9f2e25)](https://github.com/EnderRayven/NPEElearningtool/releases/latest)
-[![平台](https://img.shields.io/badge/正式版-macOS%20%7C%20Windows%20%7C%20Android-3d3935)](#正式版下载)
+[![平台](https://img.shields.io/badge/正式版-macOS%20%7C%20Windows%20%7C%20Android%20%7C%20Web-3d3935)](#正式版下载)
 
 考研学习空间是一款本地优先、无需注册的考研题库、错题复盘与学习进度工具。它把数学二、2004–2026 英语一、机械原理、机械设计与南航 851 历年真题放进同一套学习流程，并提供多轮复习、题目笔记、手写演算、学习记录和 OneDrive 多端同步。
 
-当前正式版：**v0.6.0** · **25 个题库** · **8477 道题** · 提供 macOS / Windows / Android 正式下载
+当前正式版：**v1.0.0** · **25 个题库** · **8514 道题** · 提供 macOS / Windows / Android / Web 正式下载
 
-[下载正式版](https://github.com/EnderRayven/NPEElearningtool/releases/tag/v0.6.0) · [查看更新说明](https://github.com/EnderRayven/NPEElearningtool/releases/tag/v0.6.0) · [反馈问题](https://github.com/EnderRayven/NPEElearningtool/issues)
+[下载正式版](https://github.com/EnderRayven/NPEElearningtool/releases/tag/v1.0.0) · [查看更新说明](https://github.com/EnderRayven/NPEElearningtool/releases/tag/v1.0.0) · [反馈问题](https://github.com/EnderRayven/NPEElearningtool/issues)
+
+## 最终版更新
+
+v1.0.0 是考研学习空间的最后一次大版本更新。桌面端、Android 和网页版共用同一套题库，学习记录默认保存在本机。
+
+- 在电脑上打开「设置 → 同步 → 局域网模式」，用 Android 扫码或输入连接码，即可在同一 Wi-Fi 或个人热点下读写电脑题库。只在可信网络中开启共享。
+- Android 会恢复上次使用的本机或局域网工作区和读题位置。若电脑离线，可以切回本机或重新扫码。修复 OneDrive 登录回调超时问题。
+- 模拟考试支持选择题判分、主观题半分评分、历史成绩订正和错题导出。导出预览支持长题分页、每页两题留白，默认隐藏熟练度，可手动开启。
+- 更新南航 851 真题至 2026 年回忆卷，修订英语一真题解析、写作图片和数学公式显示。25 个默认题库共 8514 题，较 v0.6.0 增加 37 题。
+
+## 默认题库下载
+
+[数学（4423 题）](https://github.com/EnderRayven/NPEElearningtool/releases/download/v1.0.0/NPEE-Study-Space-v1.0.0-Question-Bank-Math.zip) · [英语（1190 题）](https://github.com/EnderRayven/NPEElearningtool/releases/download/v1.0.0/NPEE-Study-Space-v1.0.0-Question-Bank-English.zip) · [专业课（2901 题）](https://github.com/EnderRayven/NPEElearningtool/releases/download/v1.0.0/NPEE-Study-Space-v1.0.0-Question-Bank-Professional.zip)
+
+请将所需题库分包解压并合并到同一个目录，保留各科子目录。Web 版需要 Node.js 22.13 或更高版本，解压后运行「正式版/网页版」中的启动脚本。升级前请备份整个「数据」目录，尤其是个人改过的题库和笔记。
 
 ## 功能一览
 
@@ -135,36 +150,27 @@
 
 ### macOS
 
-Apple Silicon 设备下载 [NPEE-Study-Space-0.6.0-arm64-mac.dmg](https://github.com/EnderRayven/NPEElearningtool/releases/download/v0.6.0/NPEE-Study-Space-0.6.0-arm64-mac.dmg)。
+Apple Silicon 设备下载 [NPEE-Study-Space-1.0.0-arm64-mac.dmg](https://github.com/EnderRayven/NPEElearningtool/releases/download/v1.0.0/NPEE-Study-Space-1.0.0-arm64-mac.dmg)。
 
 当前安装包尚未使用 Apple Developer ID 签名。首次打开如被系统拦截，请在 Finder 中右键应用并选择“打开”。
 
 ### Windows
 
-- [Windows x64 安装版](https://github.com/EnderRayven/NPEElearningtool/releases/download/v0.6.0/NPEE-Study-Space-Setup-0.6.0.exe)
-- [Windows x64 便携版](https://github.com/EnderRayven/NPEElearningtool/releases/download/v0.6.0/NPEE-Study-Space-0.6.0.exe)
+- [Windows x64 安装版](https://github.com/EnderRayven/NPEElearningtool/releases/download/v1.0.0/NPEE-Study-Space-Setup-1.0.0.exe)
+- [Windows x64 便携版](https://github.com/EnderRayven/NPEElearningtool/releases/download/v1.0.0/NPEE-Study-Space-1.0.0.exe)
 
 ### Android
 
-- [Android Release APK](https://github.com/EnderRayven/NPEElearningtool/releases/download/v0.6.0/NPEE-Study-Space-0.6.0-release.apk)
-- [Android SHA-256 校验文件](https://github.com/EnderRayven/NPEElearningtool/releases/download/v0.6.0/NPEE-Study-Space-v0.6.0-Android-SHA256SUMS.txt)
+- [Android Release APK](https://github.com/EnderRayven/NPEElearningtool/releases/download/v1.0.0/NPEE-Study-Space-1.0.0-release.apk)
+- [Android SHA-256 校验文件](https://github.com/EnderRayven/NPEElearningtool/releases/download/v1.0.0/NPEE-Study-Space-v1.0.0-Android-SHA256SUMS.txt)
 
-当前 Android Release APK 为便于覆盖升级既有版本，继续使用同一 Android 验收密钥签名；它不是应用商店长期发布签名。公开下载区只提供 Release 构建。
+**Android 升级须知**　本版改用独立发布证书，无法覆盖旧版。请先把旧版学习记录、笔记和自建题库备份到应用外并确认可恢复，再卸载旧版、安装新版。卸载会清除应用内的本地数据。
 
 ### 网页版
 
-下载 [v0.6.0 Web 运行包](https://github.com/EnderRayven/NPEElearningtool/releases/download/v0.6.0/NPEE-Study-Space-v0.6.0-Web.zip)，解压后运行其中的一键启动脚本。运行包仅包含程序，题库按需下载对应分包。
+下载 [v1.0.0 Web 运行包](https://github.com/EnderRayven/NPEElearningtool/releases/download/v1.0.0/NPEE-Study-Space-v1.0.0-Web.zip)，解压后运行其中的一键启动脚本。运行包仅包含程序，题库按需下载对应分包。
 
-题库数据分包与所有公开下载文件均可在 [v0.6.0 Release](https://github.com/EnderRayven/NPEElearningtool/releases/tag/v0.6.0) 中找到，并附带 SHA-256 校验文件。
-
-## v0.6.0 更新亮点
-
-- 新增模拟考试：按原题顺序限时训练、自动交卷、考后录分和历史考试回看。
-- 支持历史考试成绩订正和错题导出，完善主观题评分、翻译题半分记录与成绩回写。
-- 修复英语一真题原文、翻译上下文、写作题图和解析图片，并支持保留个人修改的内容迁移。
-- 改善数学公式、分式与笔记排版，修复公式附近多余滚动条、宽公式撑宽编辑器及导出符号异常。
-- 重整设置、检索、快捷键与窄屏界面，完善手写、自动保存、学习位置恢复和图片导出。
-- 修复 OneDrive 增量删除条件冲突的重试处理，保留冲突副本与原有同步方向。
+题库数据分包与所有公开下载文件均可在 [v1.0.0 Release](https://github.com/EnderRayven/NPEElearningtool/releases/tag/v1.0.0) 中找到，并附带 SHA-256 校验文件。
 
 ## 数据与隐私
 
